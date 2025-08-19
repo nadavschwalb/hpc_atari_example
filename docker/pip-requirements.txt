@@ -1,0 +1,9 @@
+
+gymnasium[mujoco]
+gymnasium[atari, accept-rom-license]
+stable-baselines3[extra]
+shimmy
+mujoco
+ale-py
+inflection
+tensorboard

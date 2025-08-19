@@ -1,0 +1,13 @@
+python3
+python3-pip
+libgl1
+libegl1
+libgles2
+libglfw3
+libxrandr2 
+libxinerama1 
+libxcursor1
+libxi6
+libxxf86vm1 
+patchelf
+libglib2.0-0
